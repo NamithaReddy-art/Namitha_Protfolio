@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER IMAGE */
+
+#header{
+    background-image: url("restaurentimage.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height:350px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+/* MENU SECTION */
+
+.section{
+    background-color:white;
+    padding:20px;
+    margin-bottom:35px;
+    border-radius:6px;
+}
+
+.content{
+    border:2px solid violet;
+    margin:5px;
+    padding:10px;
+}
+
+/* IMAGE LEFT */
+
+.left{
+    float:left;
+    width:20%;
+}
+
+/* DESCRIPTION */
+
+.middle{
+    float:left;
+    width:50%;
+    padding-top:25px;
+}
+
+/* PRICE RIGHT */
+
+.right{
+    float:right;
+    width:20%;
+    text-align:right;
+    padding-top:25px;
+}
